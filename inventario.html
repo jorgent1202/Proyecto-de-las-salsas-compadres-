@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Salsa picante los compadres</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="inicio.html">Inicio</a></li>
+                    <li><a href="inventario.html">Inventario y Producción</a></li>
+                    <li><a href="precios_costos.html">Precios y Costos</a></li>
+                    <li><a href="finanzas.html">Finanzas</a></li>
+                    <li><a href="pedidos.html">Gestión de Pedidos</a></li>
+                    <li><a href="login.html">Iniciar sesión</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main> 
+                <img src="./COMPADRES.png">
+                <article>
+                    <svg class= "chili-image" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-pepper"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M13 11c0 2.21 -2.239 4 -5 4s-5 -1.79 -5 -4a8 8 0 1 0 16 0a3 3 0 0 0 -6 0" /><path d="M16 8c0 -2 2 -4 4 -4" /></svg>
+                    <h1>¡Bienvenidos a Salsa Compadres!</h1>
+                    <p>En nuestra empresa, nos dedicamos a la producción y venta de salsas picantes de alta calidad. Nuestro objetivo es brindar a nuestros clientes una experiencia culinaria única, ofreciendo productos auténticos y deliciosos que realzan el sabor de sus comidas.</p>
+                </article>
+                <article>
+                    <h1>Control de Inventario y Producción</h1>
+                    <div class="calculadora">
+                        <div style="border-bottom: 2px solid #b10505; padding-bottom: 15px; margin-bottom: 20px;"></div>
+                        <h2>Stock de salsas preparadas actual</h2>
+                        <div style="border-bottom: 2px solid #b10505; padding-bottom: 15px; margin-bottom: 20px;"></div>
+                        <div class="cuadroInventario">
+                        <h3>Salsas (170ml): <span id="stock-botellas-170">0</span></h3>
+                        <h3>Salsas (350ml): <span id="stock-botellas-350">0</span></h3>
+                        </div>
+                        <div style="border-bottom: 2px solid #b10505; padding-bottom: 15px; margin-bottom: 20px;"></div>
+                        <h2>Stock de insumos actual</h2>
+                        <div style="border-bottom: 2px solid #b10505; padding-bottom: 15px; margin-bottom: 20px;"></div>
+                        <div class="cuadroInventario">
+                        <h3>Botellas vacías (170ml): <span id="stock-botellas-vacias-170">0</span></h3>
+                        <h3>Botellas vacías (350ml): <span id="stock-botellas-vacias-350">0</span></h3>
+                        <h3>Tapas (170ml): <span id="stock-tapas-170">0</span></h3>
+                        <h3>Tapas (350ml): <span id="stock-tapas-350">0</span></h3>
+                        <h3>Chile de árbol (kg): <span id="stock-chile-arbol">0</span></h3>
+                        <h3>Ajo (kg): <span id="stock-ajo">0</span></h3>
+                        <h3>Cebolla (kg): <span id="stock-cebolla">0</span></h3>
+                        <h3>Jitomate (kg): <span id="stock-jitomate">0</span></h3>
+                        <h3>Chile morita (kg): <span id="stock-chile-morita">0</span></h3>
+                        <h3>Aceite (L): <span id="stock-aceite">0</span></h3>
+                        <h3>Sal (kg): <span id="stock-sal">0</span></h3>
+                        <h3>Caldo de pollo (kg): <span id="stock-caldo-pollo">0</span></h3>
+                        <h3>Vinagre (L): <span id="stock-vinagre">0</span></h3>
+                        </div>
+                    </div>
+                    <div class="calculadora">
+                        <div class="buttons">
+                        <div style="border-bottom: 2px solid #b10505; padding-bottom: 15px; margin-bottom: 20px;"></div>
+                        <h2>Registrar nuevos insumos y productos</h2>
+                        <div style="border-bottom: 2px solid #b10505; padding-bottom: 15px; margin-bottom: 20px;"></div>
+                        <div class="cuadro">
+                            <div>
+                                <label>Nuevas Salsas (170ml):</label>
+                                <input type="number" id="nuevas-salsas-170" placeholder="Ingrese la cantidad">
+                                <button type="button" onclick="agregarInsumo('nuevas-salsas-170', 'stock-botellas-170')">Añadir</button>
+                            </div>
+                            <div>
+                                <label>Nuevas Salsas (350ml):</label>
+                                <input type="number" id="nuevas-salsas-350" placeholder="Ingrese la cantidad">
+                                <button type="button" onclick="agregarInsumo('nuevas-salsas-350', 'stock-botellas-350')">Añadir</button>
+                            </div>
+                            <div>
+                                <label>Nuevas Botellas (170ml) Compradas:</label>
+                                <input type="number" id="nuevas-botellas-170" placeholder="Ingrese la cantidad">
+                                <button type="button" onclick="agregarInsumo('nuevas-botellas-170', 'stock-botellas-vacias-170')">Añadir</button>
+                            </div>
+                        </div>
+                        <div class="cuadro">
+                            <div>
+                                <label>Nuevas tapas (170ml) compradas:</label>
+                                <input type="number" id="nuevas-tapas-170" placeholder="Ingrese la cantidad">
+                                <button type="button" onclick="agregarInsumo('nuevas-tapas-170', 'stock-tapas-170')">Añadir</button>
+                            </div>
+                            <div>
+                                <label>Nuevas botellas (350ml) compradas:</label>
+                                <input type="number" id="nuevas-botellas-350" placeholder="Ingrese la cantidad">
+                                <button type="button" onclick="agregarInsumo('nuevas-botellas-350', 'stock-botellas-vacias-350')">Añadir</button>
+                            </div>
+                            <div>
+                                <label>Nuevas tapas (350ml) compradas:</label>
+                                <input type="number" id="nuevas-tapas-350" placeholder="Ingrese la cantidad">
+                                <button type="button" onclick="agregarInsumo('nuevas-tapas-350', 'stock-tapas-350')">Añadir</button>
+
+                            </div>
+                        </div>
+                        <div class="cuadro">
+                            <div>
+                            <label>Nuevos kilos de chile de árbol comprados:</label>
+                                <input type="number" id="nuevos-chile-arbol" placeholder="Ingrese la cantidad">
+                                <button type="button" onclick="agregarInsumo('nuevos-chile-arbol', 'stock-chile-arbol')">Añadir</button>
+                            </div>
+                            <div>
+                                <label>Nuevos kilos de ajo comprados:</label>
+                                <input type="number" id="nuevos-ajo" placeholder="Ingrese la cantidad">
+                                <button type="button" onclick="agregarInsumo('nuevos-ajo', 'stock-ajo')">Añadir</button>
+                            </div>
+                            <div>
+                                <label>Nuevos kilos de cebolla comprados:</label>
+                                <input type="number" id="nuevos-cebolla" placeholder="Ingrese la cantidad">
+                                <button type="button" onclick="agregarInsumo('nuevos-cebolla', 'stock-cebolla')">Añadir</button>
+                            </div>
+                        </div>
+                        <div class="cuadro">
+                            <div>
+                                <label>Nuevos kilos de jitomate comprados:</label>
+                                <input type="number" id="nuevos-jitomate" placeholder="Ingrese la cantidad">
+                                <button type="button" onclick="agregarInsumo('nuevos-jitomate', 'stock-jitomate')">Añadir</button>
+                            </div>
+                            <div>
+                                <label>Nuevos kilos de chile morita comprados:</label>
+                                <input type="number" id="nuevos-chile-morita" placeholder="Ingrese la cantidad">
+                                <button type="button" onclick="agregarInsumo('nuevos-chile-morita', 'stock-chile-morita')">Añadir</button>
+                            </div>
+                            <div>
+                                <label>Nuevos litros de aceite comprados:</label>
+                                <input type="number" id="nuevos-aceite" placeholder="Ingrese la cantidad">
+                                <button type="button" onclick="agregarInsumo('nuevos-aceite', 'stock-aceite')">Añadir</button>
+                            </div>
+                        </div>
+                        <div class="cuadro">
+                            <div>
+                                <label>Nuevos kilos de sal comprados:</label>
+                                <input type="number" id="nuevos-sal" placeholder="Ingrese la cantidad">
+                                <button type="button" onclick="agregarInsumo('nuevos-sal', 'stock-sal')">Añadir</button>
+                            </div>
+                            <div>
+                                <label>Nuevos kilos de caldo de pollo comprados:</label>
+                                <input type="number" id="nuevos-caldo-pollo" placeholder="Ingrese la cantidad">
+                                <button type="button" onclick="agregarInsumo('nuevos-caldo-pollo', 'stock-caldo-pollo')">Añadir</button>
+                            </div>
+                            <div>
+                                <label>Nuevos litros de vinagre comprados:</label>
+                                <input type="number" id="nuevos-vinagre" placeholder="Ingrese la cantidad">
+                                <button type="button" onclick="agregarInsumo('nuevos-vinagre', 'stock-vinagre')">Añadir</button>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                </article>
+        </main>
+        <footer>
+            <small>&copy; 2026 Salsa compadres. Todos los derechos reservados.</small>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>

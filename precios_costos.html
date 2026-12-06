@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salsa picante los compadres</title>
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <nav>
+        <ul>
+            <li><a href="inicio.html">Inicio</a></li>
+            <li><a href="inventario.html">Inventario y Producción</a></li>
+            <li><a href="precios_costos.html">Precios y Costos</a></li>
+            <li><a href="finanzas.html">Finanzas</a></li>
+            <li><a href="pedidos.html">Gestión de Pedidos</a></li>
+            <li><a href="login.html">Iniciar sesión</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section>
+        <img src="./COMPADRES.png">
+        <article>
+            <svg class= "chili-image" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-pepper"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M13 11c0 2.21 -2.239 4 -5 4s-5 -1.79 -5 -4a8 8 0 1 0 16 0a3 3 0 0 0 -6 0" /><path d="M16 8c0 -2 2 -4 4 -4" /></svg>
+            <h1>¡Bienvenidos a Salsa Compadres!</h1>
+            <p>En nuestra empresa, nos dedicamos a la producción y venta de salsas picantes de alta calidad. Nuestro objetivo es brindar a nuestros clientes una experiencia culinaria única, ofreciendo productos auténticos y deliciosos que realzan el sabor de sus comidas.</p>
+        </article>
+    </section>
+    <!-- SALSA DE 170 ML -->
+     <div class="calculadora">
+        <div style="border-bottom: 2px solid #b10505; padding-bottom: 15px; margin-bottom: 20px;"></div>
+        <h2>Calculadora de Costos de Producción</h2>
+        <div style="border-bottom: 2px solid #b10505; padding-bottom: 15px; margin-bottom: 20px;"></div>
+        <div class="marco">
+      <button class="anterior" id="anterior">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-left"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M15 6l-6 6l6 6" /></svg>
+      </button>
+    <div class="carrusel">
+      <div class="pista">
+    <div class="productos">
+      <h3>Salsa de 170 ml</h3>
+        <form class="cuadro" onsubmit="calcularCostoPorcionsalsa170(event)">
+          <div>
+            <label>Precio por kilogramo de chile de arbol:</label>
+            <input required type="number" id="precio-chile-arbol" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-chile-arbol" value="0.030">
+          </div>
+          <div>
+            <label>Precio por kilogramo de ajo:</label>
+            <input required type="number" id="precio-ajo" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-ajo" value="0.015">
+          </div>
+          <div>
+            <label>Precio por kilogramo de cebolla:</label>
+            <input required type="number" id="precio-cebolla" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-cebolla" value="0.300">
+          </div>
+          <div>
+            <label>Precio por kilogramo de jitomate:</label>
+            <input required type="number" id="precio-jitomate" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-jitomate" value="0.500">
+          </div>
+          <div>
+            <label>Precio por kilogramo de chile morita:</label>
+            <input required type="number" id="precio-chile-morita" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-chile-morita" value="0.030">
+          </div>
+          <div>
+            <label>Precio por kilogramo de aceite:</label>
+            <input required type="number" id="precio-aceite" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-aceite" value="0.080">
+          </div>
+          <div>
+            <label>Precio por kilogramo de sal:</label>
+            <input required type="number" id="precio-sal" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-sal" value="0.020">
+          </div>
+          <div>
+            <label>Precio por kilogramo de caldo de pollo:</label>
+            <input required type="number" id="precio-caldo-pollo" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-caldo-pollo" value="0.028">
+          </div>
+          <div>
+            <label>Precio por kilogramo de vinagre:</label>
+            <input required type="number" id="precio-vinagre" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-vinagre" value="0.300">
+          </div>
+          <div>
+            <label>Precio por kilogramo de agua:</label>
+            <input required type="number" id="precio-agua" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-agua" value="0.100">
+          </div>
+          <div>
+            <label>Precio por de botella:</label>
+            <input required type="number" id="precio-botella" value="6">
+            <label>botellas necesarias para hacer una porción de salsa:</label>
+            <input required type="number" id="botellas-necesarias" value="6.5">
+          </div>
+          <p></p>
+          <button class="botonCalculadora"  type="submit" id="resultado-salsa"> Calcular Costo de la Porción de Salsa</button>
+        </form>
+    </div>
+        <div class="productos">
+        <!-- SALSA DE 350 ML -->
+        <h3>Salsa de 350 ml</h3>
+        <form class="cuadro" onsubmit="calcularCostoPorcionsalsa350(event)">
+          <div>
+            <label>Precio por kilogramo de chile de arbol:</label>
+            <input required type="number" id="precio-chile-arbol350" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-chile-arbol350" value="0.030">
+          </div>
+          <div>
+            <label>Precio por kilogramo de ajo:</label>
+            <input required type="number" id="precio-ajo350" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-ajo350" value="0.015">
+          </div>
+          <div>
+            <label>Precio por kilogramo de cebolla:</label>
+            <input required type="number" id="precio-cebolla350" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-cebolla350" value="0.300">
+          </div>
+          <div>
+            <label>Precio por kilogramo de jitomate:</label>
+            <input required type="number" id="precio-jitomate350" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-jitomate350" value="0.500">
+          </div>
+          <div>
+            <label>Precio por kilogramo de chile morita:</label>
+            <input required type="number" id="precio-chile-morita350" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-chile-morita350" value="0.030">
+          </div>
+          <div>
+            <label>Precio por kilogramo de aceite:</label>
+            <input required type="number" id="precio-aceite350" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-aceite350" value="0.080">
+          </div>
+          <div>
+            <label>Precio por kilogramo de sal:</label>
+            <input required type="number" id="precio-sal350" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-sal350" value="0.020">
+          </div>
+          <div>
+            <label>Precio por kilogramo de caldo de pollo:</label>
+            <input required type="number" id="precio-caldo-pollo350" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-caldo-pollo350" value="0.028">
+          </div>
+          <div>
+            <label>Precio por kilogramo de vinagre:</label>
+            <input required type="number" id="precio-vinagre350" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-vinagre350" value="0.300">
+          </div>
+          <div>
+            <label>Precio por kilogramo de agua:</label>
+            <input required type="number" id="precio-agua350" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-agua350" value="0.100">
+          </div>
+          <div>
+            <label>Precio por de botella:</label>
+            <input required type="number" id="precio-botella350" value="6">
+            <label>botellas necesarias para hacer una porción de salsa:</label>
+            <input required type="number" id="botellas-necesarias350" value="6.5">
+          </div>
+          <p></p>
+          <button class="botonCalculadora"  type="submit" id="resultado-salsa350"> Calcular Costo de la Porción de Salsa</button>
+        </form>
+        </div>
+        <div class="productos">
+        <!-- SALSA MATCHA -->
+         <h3>Salsa Matcha</h3>
+        <form class="cuadro" onsubmit="calcularCostoPorcionMatcha(event)">
+          <div>
+            <label>Precio por kilogramo de chile de arbol:</label>
+            <input required type="number" id="precio-chile-arbolMatcha" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-chile-arbolMatcha" value="0.030">
+          </div>
+          <div>
+            <label>Precio por kilogramo de ajo:</label>
+            <input required type="number" id="precio-ajoMatcha" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-ajoMatcha" value="0.015">
+          </div>
+          <div>
+            <label>Precio por kilogramo de cebolla:</label>
+            <input required type="number" id="precio-cebollaMatcha" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-cebollaMatcha" value="0.300">
+          </div>
+          <div>
+            <label>Precio por kilogramo de jitomate:</label>
+            <input required type="number" id="precio-jitomateMatcha" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-jitomateMatcha" value="0.500">
+          </div>
+          <div>
+            <label>Precio por kilogramo de chile morita:</label>
+            <input required type="number" id="precio-chile-moritaMatcha" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-chile-moritaMatcha" value="0.030">
+          </div>
+          <div>
+            <label>Precio por kilogramo de aceite:</label>
+            <input required type="number" id="precio-aceiteMatcha" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-aceiteMatcha" value="0.080">
+          </div>
+          <div>
+            <label>Precio por kilogramo de sal:</label>
+            <input required type="number" id="precio-salMatcha" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-salMatcha" value="0.020">
+          </div>
+          <div>
+            <label>Precio por kilogramo de caldo de pollo:</label>
+            <input required type="number" id="precio-caldo-polloMatcha" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-caldo-polloMatcha" value="0.028">
+          </div>
+          <div>
+            <label>Precio por kilogramo de vinagre:</label>
+            <input required type="number" id="precio-vinagreMatcha" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-vinagreMatcha" value="0.300">
+          </div>
+          <div>
+            <label>Precio por kilogramo de agua:</label>
+            <input required type="number" id="precio-aguaMatcha" placeholder="Ingrese el precio por kilogramo">
+            <label>kilos necesarios para hacer una porción de salsa:</label>
+            <input required type="number" id="kilogramos-aguaMatcha" value="0.100">
+          </div>
+          <div>
+            <label>Precio por de botella:</label>
+            <input required type="number" id="precio-botellaMatcha" value="6">
+            <label>botellas necesarias para hacer una porción de salsa:</label>
+            <input required type="number" id="botellas-necesariasMatcha" value="6.5">
+          </div>
+          <p></p>
+          <button class="botonCalculadora"  type="submit" id="resultado-salsaMatcha"> Calcular Costo de la Porción de Salsa</button>
+        </form>
+        </div>
+    </div>
+    </div>
+    <button class="siguiente" id="siguiente">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-right"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 6l6 6l-6 6" /></svg>
+            </button>
+    </div>
+  </div>
+</main>
+<footer>
+    <small>&copy; 2026 Salsa compadres. Todos los derechos reservados.</small>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
